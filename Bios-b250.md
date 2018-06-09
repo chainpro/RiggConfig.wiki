@@ -2,6 +2,9 @@ CSM - enable
 
 fastboot - disable
 
-pcie - Type2
+pcie - Gen2/1
 
 Disable sound/serial/igpu
+
+Disable PCH secureboot
+
